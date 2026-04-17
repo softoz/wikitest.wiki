@@ -1,4 +1,4 @@
-> ![ULTIBO-ORG-250x88.png"](media/ULTIBO-ORG-250x88.png)
+![ULTIBO-ORG-250x88.png](media/ULTIBO-ORG-250x88.png)
 
 Welcome to the Ultibo wiki, the place to find detailed information about
 Ultibo, what it can do and how to use it. This content will be
