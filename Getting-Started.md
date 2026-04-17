@@ -31,7 +31,7 @@ When you're ready to get started double click on the Ultibo core
 installer file you downloaded and select the language for the
 installation when prompted.
 
-> ![GettingStarted-Download.png"](media/GettingStarted-Download.png)
+![GettingStarted-Download.png](media/GettingStarted-Download.png)
 
 The installer will ask you where to install Ultibo core, by default this
 will be C:\Ultibo\Core but you can select a different folder if that
@@ -40,7 +40,7 @@ suits you.
 *Note: Due to a limitation in the compiler you cannot select a path with
 spaces in it like C:\Program Files\Ultibo.*
 
-> ![GettingStarted-Install.png"](media/GettingStarted-Install.png)
+![GettingStarted-Install.png](media/GettingStarted-Install.png)
 
 After a couple of other questions the installer will proceed to copy all
 of the necessary files to the folder you selected and configure the
@@ -48,7 +48,7 @@ installation, when it is completed you will see a dialog like the one
 below. If everything was successful you can select finish and get on
 with creating your first application.
 
-> ![GettingStarted-Installed.png"](media/GettingStarted-Installed.png)
+![GettingStarted-Installed.png](media/GettingStarted-Installed.png)
 
 ### Introduction to Lazarus
 
@@ -64,7 +64,7 @@ visiting the documentation or through the built in help.
 
 Open Lazarus IDE by selecting the icon in the start menu.
 
-> ![GettingStarted-Lazarus.png"](media/GettingStarted-Lazarus.png)
+![GettingStarted-Lazarus.png](media/GettingStarted-Lazarus.png)
 
 At the top of the screen you will find the Lazarus main bar, this
 contains all of the menu options to open, save and close projects and
@@ -73,14 +73,14 @@ you see on screen. The main bar also contains a toolbar with some
 commonly used items, you can add others by right clicking and selecting
 options.
 
-> ![GettingStarted-Lazarus-Main.png"](media/GettingStarted-Lazarus-Main.png)
+![GettingStarted-Lazarus-Main.png](media/GettingStarted-Lazarus-Main.png)
 
 Below the main bar is the source editor, this is where you edit your
 code to create your application. The source editor can have multiple
 tabs each with a different file open so you can quickly navigate between
 the units in your program.
 
-> ![GettingStarted-Lazarus-Editor.png"](media/GettingStarted-Lazarus-Editor.png)
+![GettingStarted-Lazarus-Editor.png](media/GettingStarted-Lazarus-Editor.png)
 
 ### Starting a new project
 
@@ -90,7 +90,7 @@ Enough with the introduction, let's make something! First step is to
 start a new project by selecting Project, New Project ... in the Lazarus
 menu.
 
-> ![GettingStarted-Lazarus-NewProject.png"](media/GettingStarted-Lazarus-NewProject.png)
+![GettingStarted-Lazarus-NewProject.png](media/GettingStarted-Lazarus-NewProject.png)
 
 We've defined some basic project templates to make it simple to start a
 new project, there isn't much difference between them except the options
@@ -101,7 +101,7 @@ Pi you have available.
 Raspberry Pi 2 project, have a look under Project, Project Options ...,
 Config and Target in the menu.*
 
-> ![GettingStarted-Lazarus-RaspberryPiProject.png"](media/GettingStarted-Lazarus-RaspberryPiProject.png)
+![GettingStarted-Lazarus-RaspberryPiProject.png](media/GettingStarted-Lazarus-RaspberryPiProject.png)
 
 ### The Hello World example
 
@@ -210,7 +210,7 @@ and download a toolchain and..., no we don't need to do any of that!
 Just select Run, Compile in the menu and Lazarus will pass all the
 information needed to Free Pascal which will create the executable.
 
-> ![GettingStarted-Lazarus-CompileRun.png"](media/GettingStarted-Lazarus-CompileRun.png)
+![GettingStarted-Lazarus-CompileRun.png](media/GettingStarted-Lazarus-CompileRun.png)
 
 If the top line in the messages window (below the source editor) turns
 green then compiling was successful and the application is ready to
@@ -280,7 +280,7 @@ server as the last example.
 To try out the examples just select Tools, Example Projects ... in
 Lazarus.
 
-> ![GettingStarted-Lazarus-ExampleProjects.png"](media/GettingStarted-Lazarus-ExampleProjects.png)
+![GettingStarted-Lazarus-ExampleProjects.png](media/GettingStarted-Lazarus-ExampleProjects.png)
 
 Have fun and be sure to check the
 [forum](https://ultibo.org/forum/index.php) if you have any questions.
