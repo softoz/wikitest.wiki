@@ -37,26 +37,17 @@ to Build Ultibo RTL ... in the Tools menu to start the Ultibo RTL
 Builder tool.
 
 > ![BuildFromSource-BuildRTL.png"](media/BuildFromSource-BuildRTL.png)
-> 
-> BuildFromSource-BuildRTL.png
-> 
 
 You can choose to build either the ARMv6 or ARMv7 versions of the RTL or
 both, simply click the Build button to start the process.
 
 > ![BuildFromSource-RTLBuilder.png"](media/BuildFromSource-RTLBuilder.png)
-> 
-> BuildFromSource-RTLBuilder.png
-> 
 
 When the build process has completed you will see a message at the
 bottom of the RTL Builder window indicating the result, if errors are
 shown check the message for more information.
 
 > ![BuildFromSource-RTLBuilder-Completed.png"](media/BuildFromSource-RTLBuilder-Completed.png)
-> 
-> BuildFromSource-RTLBuilder-Completed.png
-> 
 
 After completing the process, all applications compiled in Lazarus will
 use the latest version of the RTL and include any new features or fixes
