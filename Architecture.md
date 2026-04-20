@@ -90,10 +90,10 @@ Pi A, B, A+, B+, Zero and ZeroW)
 
 PlatformARMv7.pas (this includes the ARM Cortex-A7 MPCore used in the
 Raspberry Pi 2B and the ARM Cortex-A53 used by the Raspberry Pi 3 and 4
-in 32-bit mode
+in 32-bit mode)
 
 PlatformARMv8.pas (this includes the ARM Cortex-A53 MPCore used in the
-Raspberry Pi 3 and 4 in 64-bit\* mode
+Raspberry Pi 3 and 4 in 64-bit\* mode)
 
 The appropriate boot module is included in an application based on the
 Controller Type selected and passed to the compiler (-Wp), the boot
@@ -134,13 +134,7 @@ are no access controls in Ultibo core. During startup the platform
 module sets up a default page table before enabling the memory
 management unit (MMU) and caching.
 
-The default page table specifies that code memory (defined by the linker
-as the TEXT section) is executable but read only, whereas data memory
-(the DATA and BSS sections) are not executable and are read write. All
-other normal memory available for allocation is defined as read write
-and not executable so when a stack is allocated for a thread it will not
-be executable in order to avoid buffer overflow issues executing code on
-the stack.
+The default page table specifies that code memory (defined by the linker as the TEXT section) is executable but read only, whereas data memory (the DATA and BSS sections) are not executable and are read write. All other normal memory available for allocation is defined as read write and not executable so when a stack is allocated for a thread it will not be executable in order to avoid buffer overflow issues executing code on the stack.
 
 A number of other sections of the memory map are defined with specific
 settings as well, for example the vector table is executable and read
@@ -158,7 +152,7 @@ allowance for allocating executable memory to keep open the possibility
 of loadable modules in future.
 
 The page table layout can be viewed using the Page Tables link in the
-[[WebStatus|Unit-WebStatus]] unit which is also included in the demo
+[WebStatus](https://ultibo.org/wiki/Unit_WebStatus) unit which is also included in the demo
 image.
 
 ### Memory Layout
@@ -170,36 +164,35 @@ created dynamically during boot depending on things like the size of
 your image, the amount of RAM in the board and where the peripherals are located.
 
 On the Raspberry Pi the bootloader will always load our image at
-$00008000 and since we are not doing any kernel to user separation or any virtual memory mapping then there is currently no reason to move the code from where it was loaded. Based on that the general outline of the memory looks like this on a Raspberry Pi 2 or 3: 
+0x00008000 and since we are not doing any kernel to user separation or any virtual memory mapping then there is currently no reason to move the code from where it was loaded. Based on that the general outline of the memory looks like this on a Raspberry Pi 2 or 3: 
 | Start | End | Size | Description |
 |-------|-----|------|-------------|
-| $00000000 | $00001000 | 4KB | Zero page (No access at all) Used to make nil pointer reads or writes generate an exception|
-| $00001000 | $00002000 | 4KB | Vector Table (Interrupt vectors) |
-| $00002000 | $00004000 | 8KB | Unused at present (Reserved for future uses) |
-| $00004000 | $00008000 | 16KB | First level page table (The coarse page table with a granularity of 1MB on ARM) |
-| $00008000 | $XXXXXXXX | | Executable code loaded with the image (Size is determined by value of _etext from the RTL) |
-| $XXXXXXXX | $XXXXXXXX | | Initialized data loaded with the image (Size is determined by values of _data and _edata from the RTL) |
-| $XXXXXXXX | $XXXXXXXX | | Uninitialized data loaded with the image (Size is determined by values of _bss_start and _bss_end from the RTL) |
-| $XXXXXXXX | $XXXXXXXX | | Second level page table (Size is calculated during boot based on the size of the image) Normally >256KB |
-| $XXXXXXXX | $XXXXXXXX | 32KB | Initial stack (Stack used during boot)|
-| $XXXXXXXX | $XXXXXXXX | 64KB | Initial heap (Starting heap used during boot) | 
-| $XXXXXXXX | $XXXXXXXX | | Main heap (Determined by the ATAGs values passed by the boot loader) |
-| $XXXXXXXX | $XXXXXXXX | | Non shared memory (Default 8MB) |
-| $XXXXXXXX | $XXXXXXXX | | Non cached memory (Default 16MB) |
-| $XXXXXXXX | $XXXXXXXX | | Device memory (Default 0MB) |
-| $XXXXXXXX | $XXXXXXXX | | Shared memory (Default 32MB) |
-| $XXXXXXXX | $XXXXXXXX | | Local memory (Default 8MB per CPU) | 
-| $XXXXXXXX | $XXXXXXXX | | IRQ memory (Default 8MB per CPU) |
-| $XXXXXXXX | $XXXXXXXX | | FIQ memory (Default 8MB per CPU) |
-| $XXXXXXXX | $3F000000 | | GPU Memory (Size is determined by config.txt settings) Default 64MB starting at $3B000000 |
-| $3F000000 | $40000000 | 16MB | Peripherals |
-| $40000000 | $40100000 | 1MB | Local Peripherals |
+| 0x00000000 | 0x00001000 | 4KB | Zero page (No access at all) Used to make nil pointer reads or writes generate an exception|
+| 0x00001000 | 0x00002000 | 4KB | Vector Table (Interrupt vectors) |
+| 0x00002000 | 0x00004000 | 8KB | Unused at present (Reserved for future uses) |
+| 0x00004000 | 0x00008000 | 16KB | First level page table (The coarse page table with a granularity of 1MB on ARM) |
+| 0x00008000 | 0xXXXXXXXX | | Executable code loaded with the image (Size is determined by value of _etext from the RTL) |
+| 0xXXXXXXXX | 0xXXXXXXXX | | Initialized data loaded with the image (Size is determined by values of _data and _edata from the RTL) |
+| 0xXXXXXXXX | 0xXXXXXXXX | | Uninitialized data loaded with the image (Size is determined by values of _bss_start and _bss_end from the RTL) |
+| 0xXXXXXXXX | 0xXXXXXXXX | | Second level page table (Size is calculated during boot based on the size of the image) Normally >256KB |
+| 0xXXXXXXXX | 0xXXXXXXXX | 32KB | Initial stack (Stack used during boot)|
+| 0xXXXXXXXX | 0xXXXXXXXX | 64KB | Initial heap (Starting heap used during boot) | 
+| 0xXXXXXXXX | 0xXXXXXXXX | | Main heap (Determined by the ATAGs values passed by the boot loader) |
+| 0xXXXXXXXX | 0xXXXXXXXX | | Non shared memory (Default 8MB) |
+| 0xXXXXXXXX | 0xXXXXXXXX | | Non cached memory (Default 16MB) |
+| 0xXXXXXXXX | 0xXXXXXXXX | | Device memory (Default 0MB) |
+| 0xXXXXXXXX | 0xXXXXXXXX | | Shared memory (Default 32MB) |
+| 0xXXXXXXXX | 0xXXXXXXXX | | Local memory (Default 8MB per CPU) | 
+| 0xXXXXXXXX | 0xXXXXXXXX | | IRQ memory (Default 8MB per CPU) |
+| 0xXXXXXXXX | 0xXXXXXXXX | | FIQ memory (Default 8MB per CPU) |
+| 0xXXXXXXXX | 0x3F000000 | | GPU Memory (Size is determined by config.txt settings) Default 64MB starting at 0x3B000000 |
+| 0x3F000000 | 0x40000000 | 16MB | Peripherals |
+| 0x40000000 | 0x40100000 | 1MB | Local Peripherals |
 
 On Raspberry Pi A/B/Zero the Peripherals are from
-$20000000 to $21000000 and the Local Peripherals do not exist
+0x20000000 to 0x21000000 and the Local Peripherals do not exist
 whereas on the Raspberry Pi 4 the Peripherals range has moved to
-$FE000000 with the Local Peripherals immediately following at $
-FF800000.
+0xFE000000 with the Local Peripherals immediately following at 0xFF800000.
 
 You can see the actual calculation of the memory layout by looking at
 the function `RPiPageTableInit` in PlatformRPi (or `RPi2PageTableInit` /
@@ -220,8 +213,7 @@ threads which are used to handle interrupts so that RTL elements like
 threadvars and exceptions also work during interrupt handling.
 
 Timer and worker threads are used by many common components to perform
-callbacks and notification or response to events, timers and workers are
-actually just normal threads but their sole purpose is to wait for
+callbacks and notification or response to events, timers and workers are actually just normal threads but their sole purpose is to wait for
 registered timer and worker events to be triggered and process them as
 quickly as possible.
 
@@ -237,41 +229,16 @@ routinely use between 50 and 60 threads and have tested up to several
 hundred without issues.
 
 Ultibo core allows multiple priority levels for threads which start at
-IDLE and go up to CRITICAL, the Idle thread itself uses IDLE priority so
-it will only run when there is nothing else ready but you can also set
-other threads to IDLE as well for background processing. The CRITICAL
-priority is used by subsystems like USB which must respond immediately
-to the hardware and should be used very carefully to avoid starving
-other threads of CPU time. Most threads run at the NORMAL priority level
-but any thread can change priority dynamically by calling the
-appropriate API.
+IDLE and go up to CRITICAL, the Idle thread itself uses IDLE priority so it will only run when there is nothing else ready but you can also set other threads to IDLE as well for background processing. The CRITICAL priority is used by subsystems like USB which must respond immediately to the hardware and should be used very carefully to avoid starving other threads of CPU time. Most threads run at the NORMAL priority level but any thread can change priority dynamically by calling the appropriate API.
 
-The scheduler in Ultibo core is preemptive and is driven by an interrupt
-(2000 times per second on the Raspberry Pi) which checks if the current
-thread has quantum (or time slice) remaining and if there are other
-higher priority threads waiting. Each thread receives a base quantum of
-time plus a priority quantum determined by the thread priority level,
-these can be adjusted dynamically by changing the
+The scheduler in Ultibo core is preemptive and is driven by an interrupt (2000 times per second on the Raspberry Pi) which checks if the current thread has quantum (or time slice) remaining and if there are other higher priority threads waiting. Each thread receives a base quantum of time plus a priority quantum determined by the thread priority level, these can be adjusted dynamically by changing the
 SCHEDULER_THREAD_QUANTUM and SCHEDULER_PRIORITY_QUANTUM array values in
-the [[GlobalConfig|Unit-GlobalConfig]] unit. Threads can also yield their
-remaining quantum at any time if they have no further work to do and the
-use of wait states and sleep or yield is strongly encouraged in favor of
-endless loops.
+the [GlobalConfig](https://ultibo.org/wiki/Unit_GlobalConfig) unit. Threads can also yield their remaining quantum at any time if they have no further work to do and the use of wait states and sleep or yield is strongly encouraged in favor of endless loops.
 
-The implementation of the scheduler is based on a set of queues, one for
-each priority level, and a bitmap of threads ready to run at each level.
-The scheduling algorithm is not revolutionary at all but provides a
-stable and reliable way to manage and coordinate a varying number of
-threads without adding the complexities of a process model to the
-architecture.
+The implementation of the scheduler is based on a set of queues, one for each priority level, and a bitmap of threads ready to run at each level. The scheduling algorithm is not revolutionary at all but provides a stable and reliable way to manage and coordinate a varying number of threads without adding the complexities of a process model to the architecture.
 
 As with many of the internal elements of Ultibo core, the scheduler can
-actually be replaced by assigning new functions to a number of procedure
-variables declared in the
-[[Threads|Unit-Threads]]
-unit. While there is a small overhead in checking for assignment of
-variables during each call this is more than offset by the reduced
-overhead of the overall environment.
+actually be replaced by assigning new functions to a number of procedure variables declared in the [Threads](https://ultibo.org/wiki/Unit_Threads) unit. While there is a small overhead in checking for assignment of variables during each call this is more than offset by the reduced overhead of the overall environment.
 
 ### Multiple CPUs
 
@@ -319,7 +286,7 @@ be predicted, preemptive multi threading as used in Ultibo core places a
 critical reliance on synchronization of access to data in order to
 prevent multiple simultaneous accesses colliding with each other.
 
-The [[Threads|Unit-Threads]]
+The [Threads](https://ultibo.org/wiki/Unit_Threads)
 unit provides a full range of locking and synchronization primitives
 including spin locks, mutexes, critical sections and semaphores as well
 as more advanced concepts like multiple reader single writer locks,
@@ -351,7 +318,7 @@ As noted already many of the internal elements of Ultibo core can be
 dynamically adjusted while running, many others can be changed at
 startup by setting command line parameters and yet more can be
 configured in code. The heart of this configurability lies in the
-[[GlobalConfig|Unit-GlobalConfig]] unit which holds variables that
+[GlobalConfig](https://ultibo.org/wiki/Unit_GlobalConfig) unit which holds variables that
 define a host of settings used across a wide range of units.
 
 The types of items defined in the global configuration can be things
