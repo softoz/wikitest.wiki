@@ -4,7 +4,7 @@ variables during startup and are checked during the initialization of
 the particular unit.
 
 The parameters refer to either global variables defined in the
-[[GlobalConfig|Unit-GlobalConfig]] unit or to variables defined
+[GlobalConfig](https://ultibo.org/wiki/Unit_GlobalConfig) unit or to variables defined
 locally, not all are currently implemented, the ones that have been are
 documented below.
 
