@@ -95,7 +95,7 @@ Ultibo core also includes additional APIs that allow direct access to
 core functionality and support for specific hardware and protocols.
 
   
-[[Unit Reference|Unit-Reference]] - Complete API reference for all Ultibo core units.
+[Unit Reference](https://ultibo.org/wiki/Unit_Reference) - Complete API reference for all Ultibo core units.
 
 [[Environment Variables|Environment-Variables]] - Details of all
 environment variables that can be passed on the command line.
