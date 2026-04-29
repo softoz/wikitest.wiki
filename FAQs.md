@@ -8,7 +8,7 @@ Ultibo core is an embedded or bare metal development environment for Raspberry P
 </details>
 
 <details>
-<summary><b>What Ultibo be used for?</b></summary>
+<summary><b>What can Ultibo be used for?</b></summary>
 Pretty much anything, you can use Ultibo for making projects, for learning and experimenting or even for teaching. All you need is a bit of imagination to come up with endless possible uses.
 </details>
 
@@ -215,7 +215,7 @@ Sort of like Old T Bone but without the ne !
 </details>
 
 <details>
-<summary>What does Ultibo mean?</summary>
+<summary><b>What does Ultibo mean?</b></summary>
 Nothing really, the Ultibo project originally began as a search for the ultimate box but has become more about making the kinds of things we want to buy, but are not available.
 </details>
 
