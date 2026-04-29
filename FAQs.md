@@ -53,6 +53,8 @@ You can post new feature requests in the [forum](https://ultibo.org/forum/index.
 All bug reports should be posted in the [forum](https://ultibo.org/forum/index.php). Be sure to include as much detail as you can and, if possible, a simple example that shows the bug.
 </details>
 
+***
+
 #### Make
 
 <details>
