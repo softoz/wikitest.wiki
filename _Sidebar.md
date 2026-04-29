@@ -1,5 +1,5 @@
 This is a custom sidebar!
 
 - [[Home]]
-  - [[Home#whatisultibo]]
+  - [[Home#gettingstareted]]
 = [link to repository](https://github.com/softoz/wikitest/wiki)
