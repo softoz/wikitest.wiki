@@ -17,14 +17,14 @@ No, Ultibo core is a complete embedded development environment written specifica
 <details><summary><b>Why would I use Ultibo instead of Linux or Windows IoT?</b></summary>That’s up to you but sometimes it makes sense for a particular project to not have the extra overhead of a full operating system. Just as both Linux and Windows have their place, so does Ultibo.</details>
 <br/>
 <details><summary><b>Can I contribute to Ultibo?</b></summary>
-Yes, there are many possible ways to contribute, share your projects so that others can learn from them, write code to support a missing feature and submit it or just answer questions in the <a href="https://ultibo.org/forum/index.php">forums</a>. Anything you do will help make Ultibo what you want it to be.</details>
+Yes, there are many possible ways to contribute, share your projects so that others can learn from them, write code to support a missing feature and submit it or just answer questions in the [[forums|https://ultibo.org/forum/index.php]]. Anything you do will help make Ultibo what you want it to be.</details>
 <br/>
 <details><summary><b>Why Raspberry Pi, why not (name of other board)?</b></summary>Raspberry Pi is clearly the market leader when it comes to small single board computers for hobby and educational use. We fully intend for Ultibo to support other boards, which ones and when depends on what the community shows interest in.</details>
 <br/>
 <details><summary><b>How do I request a new feature?</b></summary>
-You can post new feature requests in the <a href="https://ultibo.org/forum/index.php">forums</a>, there’s no guarantee when the feature will be added but it will go on the list.</details>
+You can post new feature requests in the [[forum|https://ultibo.org/forum/index.php]], there’s no guarantee when the feature will be added but it will go on the list.</details>
 <br/>
-<details><summary><b>I think I found a bug, where should I report it?</b></summary>All bug reports should be posted in the <a href="https://ultibo.org/forum/index.php">forums</a>. Be sure to include as much detail as you can and, if possible, a simple example that shows the bug.</details><br/>
+<details><summary><b>I think I found a bug, where should I report it?</b></summary>All bug reports should be posted in the [[forum|https://ultibo.org/forum/index.php]]. Be sure to include as much detail as you can and, if possible, a simple example that shows the bug.</details><br/>
 
 ***
 
@@ -50,7 +50,7 @@ Yes, Ultibo uses all 4 CPUs when running on a Raspberry Pi 2, 3 or 4 and distrib
 <br/>
 <details><summary><b>Can I use an emulator (like QEMU etc) for testing apps I develop with Ultibo?</b></summary>Yes, in fact the Ultibo installer for Windows includes a cut down version of QEMU so you can compile your project and launch it directly in QEMU.</details>
 <br/>
-<details><summary><b>What if I need more detailed technical information?</b></summary>The best source of detailed information on Ultibo will always be the <a href="https://github.com/ultibohub/Core/wiki">wiki</a>. We’re continually adding more information and if there is something you would like added let us know.</details>
+<details><summary><b>What if I need more detailed technical information?</b></summary>The best source of detailed information on Ultibo will always be the [[wiki|https://github.com/ultibohub/Core/wiki]]. We’re continually adding more information and if there is something you would like added let us know.</details>
 <br/>
 <details><summary><b>Is Ultibo ready for creating real products?</b></summary>Yes, we think it is. There are still some missing pieces but Ultibo is already very stable and has more features than many other projects.</details><br/>
 
@@ -74,19 +74,19 @@ The GNU LGPL version 2.1, the same license used by many other popular open sourc
 ### Getting started
 
 <details><summary><b>How do I download Ultibo?</b></summary>
-Simply go to the <a href="https://ultibo.org/download/">download</a> page and click on the Ultibo core installer download. This will give you the complete package including the compiler and IDE so you can get started immediately.</details>
+Simply go to the [[download|https://ultibo.org/download/]] page and click on the Ultibo core installer download. This will give you the complete package including the compiler and IDE so you can get started immediately.</details>
 <br/>
-<details><summary><b>How do I install an Ultibo image on my Raspberry Pi?</b></summary>An Ultibo image only needs to be copied to the SD card to be ready for use. You will also need to copy the Raspberry Pi firmware files onto the card, a link to those can be found on the <a href="https://ultibo.org/download/">download</a> page.</details>
+<details><summary><b>How do I install an Ultibo image on my Raspberry Pi?</b></summary>An Ultibo image only needs to be copied to the SD card to be ready for use. You will also need to copy the Raspberry Pi firmware files onto the card, a link to those can be found on the [[download|https://ultibo.org/download/]] page.</details>
 <br/>
 <details><summary><b>Do I need anything else to get started?</b></summary>You’ll need a Raspberry Pi of course and an SD card, other than that everything you need to start creating apps is included in the download.</details>
 <br/>
 <details><summary><b>Do you have example projects I can start with?</b></summary>Yes, from within the Lazarus IDE select Tools, Example Projects from the menu. There are a selection of examples ranging from basic to advanced to help you get started.</details>
 <br/>
 <details><summary><b>How do I get support?</b></summary>
-The best way to get support is to post a question in the <a href="https://ultibo.org/forum/index.php">forums</a>. Make sure you search previous posts and check the <a href="https://github.com/ultibohub/Core/wiki">wiki</a> to see if your question is already answered.</details>
+The best way to get support is to post a question in the [[forums|https://ultibo.org/forum/index.php]]. Make sure you search previous posts and check the [[wiki|https://github.com/ultibohub/Core/wiki]] to see if your question is already answered.</details>
 <br/>
 <details><summary><b>Where do I buy a Raspberry Pi etc?</b></summary>
-There are many great suppliers of Raspberry Pi and accessories all over the world. Take a look at the <a href="https://ultibo.org/make/">Make</a> page for a few suggestions.</details><br/>
+There are many great suppliers of Raspberry Pi and accessories all over the world. Take a look at the [[Make|https://ultibo.org/make/]] page for a few suggestions.</details><br/>
 
 ***
 
@@ -96,7 +96,7 @@ There are many great suppliers of Raspberry Pi and accessories all over the worl
 <br/>
 <details><summary><b>Why not use a language like C, Python or PHP?</b></summary>There are probably more programming languages available today than you could list on a single page, we decided on Free Pascal because it is powerful, flexible and offers the range of features needed to create Ultibo. If you’ve never tried Pascal give it a go, you might be surprised.</details>
 <br/>
-<details><summary><b>I am new to Free Pascal, how do I start learning?</b></summary>There are many great resources for Free Pascal programming. Have a look at the list of resources on the <a href="https://ultibo.org/make/">Make</a> page and also check the resources section in the <a href="https://github.com/ultibohub/Core/wiki">wiki</a>.</details>
+<details><summary><b>I am new to Free Pascal, how do I start learning?</b></summary>There are many great resources for Free Pascal programming. Have a look at the list of resources on the [[Make|https://ultibo.org/make/]] page and also check the resources section in the [[wiki|https://github.com/ultibohub/Core/wiki]].</details>
 <br/>
 <details><summary><b>I already have Free Pascal and Lazarus installed, can I just download the source code?</b></summary>No, Ultibo requires a customised build of both Free Pascal and Lazarus, however you can install our build of Lazarus without affecting your existing installation because the paths have been changed to avoid any conflict.</details>
 <br/>
@@ -117,17 +117,17 @@ Sort of like Old T Bone but without the ne !</details>
 Nothing really, the Ultibo project originally began as a search for the ultimate box but has become more about making the kinds of things we want to buy, but are not available.</details>
 <br/>
 <details><summary><b>Who created Ultibo?</b></summary>
-Ultibo was created by <a href="http://softoz.com.au/">SoftOz</a>, an Australian software development company who believe that the future of technology lies in the incredible possibilities of embedded devices or IoT. Almost all of the code so far was written by SoftOz director and Ultibo co-creator Garry Wood.</details>
+Ultibo was created by [[SoftOz|http://softoz.com.au/]], an Australian software development company who believe that the future of technology lies in the incredible possibilities of embedded devices or IoT. Almost all of the code so far was written by SoftOz director and Ultibo co-creator Garry Wood.</details>
 <br/>
 <details><summary><b>How is Ultibo funded?</b></summary>
-Up to the point of release Ultibo was funded personally by its co-creators Garry and Annette, we are now inviting others to help <a href="https://ultibo.org/supporting-ultibo/">sponsor</a> the continued development of what we hope will be an important element in the future of embedded devices.</details>
+Up to the point of release Ultibo was funded personally by its co-creators Garry and Annette, we are now inviting others to help [[sponsor|https://ultibo.org/supporting-ultibo/]] the continued development of what we hope will be an important element in the future of embedded devices.</details>
 <br/>
 <details><summary><b>How can I support Ultibo?</b></summary>
-Like any open source project there are many ways you can help and contribute, becoming a member, writing code, sharing your knowledge or sponsoring a feature just to name a few. We’ve created a <a href="https://ultibo.org/supporting-ultibo/">page</a> to offer some more suggestions.
+Like any open source project there are many ways you can help and contribute, becoming a member, writing code, sharing your knowledge or sponsoring a feature just to name a few. We’ve created a [[page|https://ultibo.org/supporting-ultibo/]] to offer some more suggestions.
 </details>
 <br/>
-<details><summary><b>Can I get commercial support for Ultibo?</b></summary>Yes, we can offer a range of support services to suit your needs, please <a href="mailto:info@ultibo.org">contact us</a> to find out more.
+<details><summary><b>Can I get commercial support for Ultibo?</b></summary>Yes, we can offer a range of support services to suit your needs, please [[contact us|mailto:info@ultibo.org]] to find out more.
 </details>
 <br/>
-<details><summary><b>How can our organization support the Ultibo project?</b></summary>Corporate support such as sponsorship, advertising or other arrangements is always welcome. Please <a href="mailto:info@ultibo.org">contact us</a> to discuss what could suit your needs.
+<details><summary><b>How can our organization support the Ultibo project?</b></summary>Corporate support such as sponsorship, advertising or other arrangements is always welcome. Please [[contact us|mailto:info@ultibo.org]] to discuss what could suit your needs.
 </details><br/>
