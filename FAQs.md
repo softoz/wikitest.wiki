@@ -126,8 +126,8 @@ Up to the point of release Ultibo was funded personally by its co-creators Garry
 Like any open source project there are many ways you can help and contribute, becoming a member, writing code, sharing your knowledge or sponsoring a feature just to name a few. We’ve created a [[page|https://ultibo.org/supporting-ultibo/]] to offer some more suggestions.
 </details>
 <br/>
-<details><summary><b>Can I get commercial support for Ultibo?</b></summary>Yes, we can offer a range of support services to suit your needs, please [[contact us|mailto:info@ultibo.org]] to find out more.
+<details><summary><b>Can I get commercial support for Ultibo?</b></summary>Yes, we can offer a range of support services to suit your needs, please <a href="mailto:info@ultibo.org">contact us</a> to find out more.
 </details>
 <br/>
-<details><summary><b>How can our organization support the Ultibo project?</b></summary>Corporate support such as sponsorship, advertising or other arrangements is always welcome. Please [[contact us|mailto:info@ultibo.org]] to discuss what could suit your needs.
+<details><summary><b>How can our organization support the Ultibo project?</b></summary>Corporate support such as sponsorship, advertising or other arrangements is always welcome. Please <a href="mailto:info@ultibo.org">contact us</a> to discuss what could suit your needs.
 </details><br/>
